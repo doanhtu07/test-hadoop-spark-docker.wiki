@@ -62,10 +62,16 @@ So you might want to change it to `/usr/lib/jvm/java-11-openjdk-arm64`
 
 ---
 
-1. Change JAVA_HOME in environment
+1. Change JAVA_HOME in bashrc and source it
 
 ```
-export JAVA_HOME=/usr/lib/jvm/java-11-openjdk-arm64
+vim ~/.bashrc
+```
+
+- Then change JAVA_HOME there to `/usr/lib/jvm/java-11-openjdk-arm64`
+
+```
+source ~/.bashrc
 ```
 
 ---
