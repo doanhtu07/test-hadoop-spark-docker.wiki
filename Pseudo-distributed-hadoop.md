@@ -11,7 +11,7 @@ Build pseudo distributed hadoop on docker
 docker compose -f ./build-pseudo-distributed/docker-compose.yml up -d
 ```
 
-# Execute container's shell
+# Step 2. Execute container's shell
 
 Get into the container and play around.
 
@@ -19,15 +19,15 @@ Get into the container and play around.
 docker exec -it build-pseudo-distributed-hadoop-1 /bin/bash
 ```
 
-# Check processes with jps
+# Step 3. Check processes with jps
 
 ```
 jps
 ```
 
-# Check ports
+# Step 4. Check ports
 
-Input the PID in there.
+Input the PID of processes here to see their ports inside the container
 
 ```
 ss -tulnp | grep <PID>
