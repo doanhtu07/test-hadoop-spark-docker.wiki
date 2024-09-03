@@ -11,9 +11,9 @@ Build pseudo distributed hadoop on docker
 docker compose -f ./build-pseudo-distributed/docker-compose.yml up -d
 ```
 
-# Other steps
+# Execute container's shell
 
-Pretty much the same as above. Get into the container and play around.
+Get into the container and play around.
 
 ```
 docker exec -it build-pseudo-distributed-hadoop-1 /bin/bash
