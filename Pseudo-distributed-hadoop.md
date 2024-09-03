@@ -88,7 +88,7 @@ vim /usr/local/hadoop/etc/hadoop/hadoop-env.sh
 
 3. Rerun `/start.sh`
 
-So since the JAVA_HOME was not set correctly and you've just fixed it, now we need to start the cluster using my custom script.
+So since the JAVA_HOME was not set correctly and you've just fixed it, now we need to start the cluster again using my custom script.
 
 ```
 /bin/bash /start.sh
