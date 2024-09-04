@@ -62,31 +62,15 @@ So you might want to change it to `/usr/lib/jvm/java-11-openjdk-arm64`
 
 ---
 
-1. Change JAVA_HOME in bashrc and source it
+1. Run script to fix JAVA_HOME
 
 ```
-vim ~/.bashrc
-```
-
-- Then change JAVA_HOME there to `/usr/lib/jvm/java-11-openjdk-arm64`
-
-```
-source ~/.bashrc
+source /fixes/apple-silicon-java-home.sh
 ```
 
 ---
 
-2. Change JAVA_HOME in hadoop-env.sh
-
-```
-vim /usr/local/hadoop/etc/hadoop/hadoop-env.sh
-```
-
-- Then change JAVA_HOME there to `/usr/lib/jvm/java-11-openjdk-arm64`
-
----
-
-3. Rerun `/start.sh`
+2. Rerun `/start.sh`
 
 So since the JAVA_HOME was not set correctly and you've just fixed it, now we need to start the cluster again using my custom script.
 
@@ -96,4 +80,4 @@ So since the JAVA_HOME was not set correctly and you've just fixed it, now we ne
 
 ---
 
-4. Create a new shell with `docker exec` and test commands like `jps` there
+3. Create a new shell with `docker exec` and test commands like `jps` there
